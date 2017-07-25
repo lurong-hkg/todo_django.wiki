@@ -12,10 +12,12 @@
   the new branch, and git pull just like a tool to envolve and update the downloaded branch into remote branch.
 
 3. How to create a branch
-  
+  in github create a new repository
 
 
 4. How to make a commit
+  git commit -m 'init commit'
+
 5. How to push a branch to remote
   
   touch ***
@@ -23,7 +25,7 @@
   git init
   git add -A
   git commit -m 'init commit'
-  git log
+  git log ????
   git remote add origin address
   git push -u origin master
 
