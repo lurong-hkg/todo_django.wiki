@@ -17,5 +17,18 @@
 
 4. How to make a commit
 5. How to push a branch to remote
+  
+  touch ***
+  pwd|pbcopy : to git the address of the branch
+  git init
+  git add -A
+  git commit -m 'init commit'
+  git log
+  git remote add origin address
+  git push -u origin master
+
 6. How to create a pull request 
+  git pull
 7. How to create a repository
+ mkdir ***
+ pwd|pbcopy 
